@@ -1,3 +1,4 @@
+// A short pause keeps morning errands in their proper order.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // A small program for a small stage: one joke, one line, no extra noise.
